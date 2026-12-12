@@ -1,0 +1,5 @@
+partition,cpu_execution_time_ms,packets,budget_overruns,budget_overrun_ms
+cooperative,1200.0,1000,0,0.0
+mapping,3840.0,400,0,0.0
+perception,86400.0,14000,400,1360.0000000000484
+safety,4.2,21,0,0.0

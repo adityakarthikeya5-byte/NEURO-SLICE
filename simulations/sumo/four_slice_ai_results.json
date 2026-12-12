@@ -1,0 +1,227 @@
+{
+  "equal": {
+    "generated": 12941,
+    "on_time": 7676,
+    "missed": 5265,
+    "pending": 0,
+    "miss_rate_percent": 40.68464569971409,
+    "weighted_misses": 15795.0,
+    "guard_ms": 5,
+    "actions": {
+      "balanced": 1250
+    },
+    "by_class": {
+      "EBA": {
+        "generated": 5,
+        "on_time": 5,
+        "missed": 0,
+        "pending": 0
+      },
+      "CAM": {
+        "generated": 5040,
+        "on_time": 5040,
+        "missed": 0,
+        "pending": 0
+      },
+      "LiDAR": {
+        "generated": 6720,
+        "on_time": 1455,
+        "missed": 5265,
+        "pending": 0
+      },
+      "CPM": {
+        "generated": 840,
+        "on_time": 840,
+        "missed": 0,
+        "pending": 0
+      },
+      "HD Map": {
+        "generated": 336,
+        "on_time": 336,
+        "missed": 0,
+        "pending": 0
+      }
+    }
+  },
+  "fixed_perception": {
+    "generated": 12941,
+    "on_time": 12941,
+    "missed": 0,
+    "pending": 0,
+    "miss_rate_percent": 0.0,
+    "weighted_misses": 0.0,
+    "guard_ms": 5,
+    "actions": {
+      "perception": 1250
+    },
+    "by_class": {
+      "EBA": {
+        "generated": 5,
+        "on_time": 5,
+        "missed": 0,
+        "pending": 0
+      },
+      "CAM": {
+        "generated": 5040,
+        "on_time": 5040,
+        "missed": 0,
+        "pending": 0
+      },
+      "LiDAR": {
+        "generated": 6720,
+        "on_time": 6720,
+        "missed": 0,
+        "pending": 0
+      },
+      "CPM": {
+        "generated": 840,
+        "on_time": 840,
+        "missed": 0,
+        "pending": 0
+      },
+      "HD Map": {
+        "generated": 336,
+        "on_time": 336,
+        "missed": 0,
+        "pending": 0
+      }
+    }
+  },
+  "heuristic": {
+    "generated": 12941,
+    "on_time": 12941,
+    "missed": 0,
+    "pending": 0,
+    "miss_rate_percent": 0.0,
+    "weighted_misses": 0.0,
+    "guard_ms": 5,
+    "actions": {
+      "perception": 1200,
+      "balanced": 50
+    },
+    "by_class": {
+      "EBA": {
+        "generated": 5,
+        "on_time": 5,
+        "missed": 0,
+        "pending": 0
+      },
+      "CAM": {
+        "generated": 5040,
+        "on_time": 5040,
+        "missed": 0,
+        "pending": 0
+      },
+      "LiDAR": {
+        "generated": 6720,
+        "on_time": 6720,
+        "missed": 0,
+        "pending": 0
+      },
+      "CPM": {
+        "generated": 840,
+        "on_time": 840,
+        "missed": 0,
+        "pending": 0
+      },
+      "HD Map": {
+        "generated": 336,
+        "on_time": 336,
+        "missed": 0,
+        "pending": 0
+      }
+    }
+  },
+  "ppo": {
+    "generated": 12941,
+    "on_time": 12786,
+    "missed": 155,
+    "pending": 0,
+    "miss_rate_percent": 1.1977436055946218,
+    "weighted_misses": 465.0,
+    "guard_ms": 5,
+    "actions": {
+      "mapping": 54,
+      "perception": 1150,
+      "balanced": 46
+    },
+    "by_class": {
+      "EBA": {
+        "generated": 5,
+        "on_time": 5,
+        "missed": 0,
+        "pending": 0
+      },
+      "CAM": {
+        "generated": 5040,
+        "on_time": 5040,
+        "missed": 0,
+        "pending": 0
+      },
+      "LiDAR": {
+        "generated": 6720,
+        "on_time": 6565,
+        "missed": 155,
+        "pending": 0
+      },
+      "CPM": {
+        "generated": 840,
+        "on_time": 840,
+        "missed": 0,
+        "pending": 0
+      },
+      "HD Map": {
+        "generated": 336,
+        "on_time": 336,
+        "missed": 0,
+        "pending": 0
+      }
+    }
+  },
+  "ppo_no_guard": {
+    "generated": 12941,
+    "on_time": 12790,
+    "missed": 151,
+    "pending": 0,
+    "miss_rate_percent": 1.16683409319218,
+    "weighted_misses": 453.0,
+    "guard_ms": 0,
+    "actions": {
+      "mapping": 54,
+      "perception": 1150,
+      "balanced": 46
+    },
+    "by_class": {
+      "EBA": {
+        "generated": 5,
+        "on_time": 5,
+        "missed": 0,
+        "pending": 0
+      },
+      "CAM": {
+        "generated": 5040,
+        "on_time": 5040,
+        "missed": 0,
+        "pending": 0
+      },
+      "LiDAR": {
+        "generated": 6720,
+        "on_time": 6569,
+        "missed": 151,
+        "pending": 0
+      },
+      "CPM": {
+        "generated": 840,
+        "on_time": 840,
+        "missed": 0,
+        "pending": 0
+      },
+      "HD Map": {
+        "generated": 336,
+        "on_time": 336,
+        "missed": 0,
+        "pending": 0
+      }
+    }
+  }
+}

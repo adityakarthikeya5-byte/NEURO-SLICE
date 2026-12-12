@@ -1,0 +1,3 @@
+scenario,policy,cpu,background_priority,emergency_priority,background_start_ns,alert_release_ns,emergency_start_ns,emergency_finish_ns,background_resume_ns,background_finish_ns,expected_order_verified
+equal_priority,SCHED_FIFO,0,10,10,293054967854,293058281498,293064626023,293065627831,293058285567,293064286187,1
+emergency_priority,SCHED_FIFO,0,10,20,293097811690,293101081561,293101088317,293102088791,293110558045,293116797825,1

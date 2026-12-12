@@ -1,0 +1,639 @@
+{
+  "source_manifest": {
+    "source": "four_slice_received.csv",
+    "sha256": "e42c417295b2824f85700c0244565345a3f132fc628e01415c9910580e8728ab",
+    "cpu_rate_bits_per_ms": 10000,
+    "deadline_policy": "local ECU deadline = receive time + original class deadline; combined deadline = original transmit time + original class deadline",
+    "budget_policy": "previous 10 ms received CPU demand, 10% floor each, 60% demand-proportional; equal when no previous demand",
+    "endpoints": {
+      "EDGE": {
+        "received_jobs": 10649,
+        "eba_jobs": 0
+      },
+      "Follower_1": {
+        "received_jobs": 5,
+        "eba_jobs": 5
+      },
+      "Follower_2": {
+        "received_jobs": 5,
+        "eba_jobs": 5
+      },
+      "Follower_3": {
+        "received_jobs": 5,
+        "eba_jobs": 5
+      }
+    }
+  },
+  "target_operator_reported": "QNX 8.0 x86-64 VirtualBox vm3; launched via QNX SDP qconn/GDB",
+  "verification": "16 QNX target runs audited against packet mappings and CPU ledgers. Eight QNX model runs also matched the x86-64 Windows deterministic reference.",
+  "runs": [
+    {
+      "endpoint": "EDGE",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs": 10649,
+      "local_deadline_misses": 9430,
+      "combined_deadline_misses_received_only": 10472,
+      "mean_completed_ecu_latency_ms": 83.8445283018868,
+      "budget_overrun_rows": 0,
+      "eba": []
+    },
+    {
+      "endpoint": "EDGE",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs": 10649,
+      "local_deadline_misses": 8985,
+      "combined_deadline_misses_received_only": 10543,
+      "mean_completed_ecu_latency_ms": 42.086875,
+      "budget_overrun_rows": 0,
+      "eba": []
+    },
+    {
+      "endpoint": "EDGE",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs": 10649,
+      "local_deadline_misses": 9929,
+      "combined_deadline_misses_received_only": 10609,
+      "mean_completed_ecu_latency_ms": 46.04809726027397,
+      "budget_overrun_rows": 2432,
+      "eba": []
+    },
+    {
+      "endpoint": "EDGE",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs": 10649,
+      "local_deadline_misses": 9609,
+      "combined_deadline_misses_received_only": 10641,
+      "mean_completed_ecu_latency_ms": 18.03179756326148,
+      "budget_overrun_rows": 1567,
+      "eba": []
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 0.44,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11890",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013300,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11893",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013500,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11896",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013700,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11901",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013900,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11904",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014100,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 0.44,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11890",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013300,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11893",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013500,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11896",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013700,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11901",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013900,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11904",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014100,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 1.5592000000000001,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11890",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014420,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11893",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014620,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11896",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014819,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11901",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015019,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11904",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015218,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 2.5158,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11890",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015377,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11893",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015576,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11896",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015776,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11901",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015975,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11904",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12016175,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 0.44,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11891",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013200,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11894",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013500,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11897",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013700,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11902",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013900,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11905",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014100,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 0.44,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11891",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013200,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11894",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013500,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11897",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013700,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11902",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013900,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11905",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014100,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 1.3688,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11891",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014205,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11894",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014410,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11897",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014610,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11902",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014810,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11905",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015009,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 2.1738000000000004,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11891",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015014,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11894",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015214,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11897",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015414,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11902",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015614,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11905",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12015813,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 0.44,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11892",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013000,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11895",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013400,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11898",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013600,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11903",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013800,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11906",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014000,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 0.44,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11892",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013000,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11895",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013400,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11898",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013600,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11903",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013800,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11906",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014000,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 1.0255999999999998,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11892",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013654,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11895",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013970,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11898",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014169,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11903",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014368,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11906",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014567,
+          "end_to_end_on_time": false
+        }
+      ]
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs": 5,
+      "local_deadline_misses": 0,
+      "combined_deadline_misses_received_only": 5,
+      "mean_completed_ecu_latency_ms": 0.9158,
+      "budget_overrun_rows": 0,
+      "eba": [
+        {
+          "network_packet_id": "11892",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013582,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11895",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12013849,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11898",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014049,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11903",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014248,
+          "end_to_end_on_time": false
+        },
+        {
+          "network_packet_id": "11906",
+          "network_status": "LATE",
+          "ecu_outcome": "on_time",
+          "finish_us": 12014451,
+          "end_to_end_on_time": false
+        }
+      ]
+    }
+  ]
+}

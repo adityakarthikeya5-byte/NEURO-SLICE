@@ -1,0 +1,30 @@
+MsgNak received - resending
+Remote target is little-endian
+Remote: /tmp/neuro_aux_0902a1a069_stress
+[New pid 811010 tid 1]
+[New pid 811010 tid 2]
+[New pid 811010 tid 3]
+[New pid 811010 tid 4]
+[New pid 811010 tid 5]
+light (35% nominal background per ECU) | workers=4 | misses=0/144 | safety=0/24 | emergency interruptions=24
+
+warning: Thread pid 811010 tid 2 already exists!
+warning: Thread pid 811010 tid 3 already exists!
+warning: Thread pid 811010 tid 4 already exists!
+warning: Thread pid 811010 tid 5 already exists!
+medium (65% nominal background per ECU) | workers=4 | misses=0/144 | safety=0/24 | emergency interruptions=24
+
+warning: Thread pid 811010 tid 2 already exists!
+warning: Thread pid 811010 tid 3 already exists!
+warning: Thread pid 811010 tid 4 already exists!
+warning: Thread pid 811010 tid 5 already exists!
+heavy (95% nominal background per ECU) | workers=4 | misses=0/144 | safety=0/24 | emergency interruptions=24
+
+warning: Thread pid 811010 tid 2 already exists!
+warning: Thread pid 811010 tid 3 already exists!
+warning: Thread pid 811010 tid 4 already exists!
+warning: Thread pid 811010 tid 5 already exists!
+overload (125% nominal background per ECU) | workers=4 | misses=108/144 | safety=0/24 | emergency interruptions=24
+
+[Inferior 1 (pid 811010) exited normally]
+No inferior.

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+dashboard_backup/
+*-x86_64
+README_START_HERE.md
+STEP_*.md
+START_INTEGRATED_DEMO.txt
+RUN_DASHBOARD.bat
+.vscode/
+.DS_Store

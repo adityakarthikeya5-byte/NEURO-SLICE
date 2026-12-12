@@ -1,0 +1,951 @@
+{
+  "status": "pass",
+  "network_scope": "received packets only",
+  "host_model_crosscheck": true,
+  "runs": [
+    {
+      "endpoint": "EDGE",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs_received": 10649,
+      "jobs_completed": 1219,
+      "local_successes": 1219,
+      "local_misses": 9430,
+      "safety_partition_misses": 4239,
+      "combined_misses_received_only": 10472,
+      "eba_received": 0,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 0,
+      "ecu_latency": {
+        "n": 1219,
+        "mean_us": 83844.528,
+        "max_us": 500000,
+        "p95_us": 453080,
+        "p99_us": 497200
+      },
+      "network_latency": {
+        "n": 10649,
+        "mean_us": 1972800.293,
+        "max_us": 7719300,
+        "p95_us": 6991300,
+        "p99_us": 7700300
+      },
+      "combined_latency": {
+        "n": 1219,
+        "mean_us": 234075.422,
+        "max_us": 4532850,
+        "p95_us": 1013600,
+        "p99_us": 3593680
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2810000,
+          "charged_us": 2403600,
+          "charged_pct_of_budget": 85.537
+        },
+        "perception": {
+          "budget_us": 7025000,
+          "charged_us": 6437880,
+          "charged_pct_of_budget": 91.642
+        },
+        "cooperative": {
+          "budget_us": 1405000,
+          "charged_us": 370700,
+          "charged_pct_of_budget": 26.384
+        },
+        "mapping": {
+          "budget_us": 2810000,
+          "charged_us": 2445600,
+          "charged_pct_of_budget": 87.032
+        }
+      }
+    },
+    {
+      "endpoint": "EDGE",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs_received": 10649,
+      "jobs_completed": 1664,
+      "local_successes": 1664,
+      "local_misses": 8985,
+      "safety_partition_misses": 3905,
+      "combined_misses_received_only": 10543,
+      "eba_received": 0,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 0,
+      "ecu_latency": {
+        "n": 1664,
+        "mean_us": 42086.875,
+        "max_us": 499620,
+        "p95_us": 360130,
+        "p99_us": 481620
+      },
+      "network_latency": {
+        "n": 10649,
+        "mean_us": 1972800.293,
+        "max_us": 7719300,
+        "p95_us": 6991300,
+        "p99_us": 7700300
+      },
+      "combined_latency": {
+        "n": 1664,
+        "mean_us": 129976.346,
+        "max_us": 4533420,
+        "p95_us": 474020,
+        "p99_us": 3367070
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3529960,
+          "charged_us": 3168560,
+          "charged_pct_of_budget": 89.762
+        },
+        "perception": {
+          "budget_us": 6688210,
+          "charged_us": 6423220,
+          "charged_pct_of_budget": 96.038
+        },
+        "cooperative": {
+          "budget_us": 1804300,
+          "charged_us": 594360,
+          "charged_pct_of_budget": 32.941
+        },
+        "mapping": {
+          "budget_us": 2027530,
+          "charged_us": 1687130,
+          "charged_pct_of_budget": 83.211
+        }
+      }
+    },
+    {
+      "endpoint": "EDGE",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs_received": 10649,
+      "jobs_completed": 730,
+      "local_successes": 720,
+      "local_misses": 9929,
+      "safety_partition_misses": 4517,
+      "combined_misses_received_only": 10609,
+      "eba_received": 0,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 0,
+      "ecu_latency": {
+        "n": 730,
+        "mean_us": 46048.097,
+        "max_us": 499712,
+        "p95_us": 387805,
+        "p99_us": 490480
+      },
+      "network_latency": {
+        "n": 10649,
+        "mean_us": 1972800.293,
+        "max_us": 7719300,
+        "p95_us": 6991300,
+        "p99_us": 7700300
+      },
+      "combined_latency": {
+        "n": 730,
+        "mean_us": 204596.303,
+        "max_us": 4533671,
+        "p95_us": 1064129,
+        "p99_us": 4075866
+      },
+      "budget_overrun_rows": 2432,
+      "max_budget_overrun_us": 20578,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2812000,
+          "charged_us": 2408305,
+          "charged_pct_of_budget": 85.644
+        },
+        "perception": {
+          "budget_us": 7030000,
+          "charged_us": 6022933,
+          "charged_pct_of_budget": 85.675
+        },
+        "cooperative": {
+          "budget_us": 1406000,
+          "charged_us": 333519,
+          "charged_pct_of_budget": 23.721
+        },
+        "mapping": {
+          "budget_us": 2812000,
+          "charged_us": 902442,
+          "charged_pct_of_budget": 32.093
+        }
+      }
+    },
+    {
+      "endpoint": "EDGE",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs_received": 10649,
+      "jobs_completed": 1067,
+      "local_successes": 1040,
+      "local_misses": 9609,
+      "safety_partition_misses": 4219,
+      "combined_misses_received_only": 10641,
+      "eba_received": 0,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 0,
+      "ecu_latency": {
+        "n": 1067,
+        "mean_us": 18031.798,
+        "max_us": 491537,
+        "p95_us": 19997,
+        "p99_us": 49751
+      },
+      "network_latency": {
+        "n": 10649,
+        "mean_us": 1972800.293,
+        "max_us": 7719300,
+        "p95_us": 6991300,
+        "p99_us": 7700300
+      },
+      "combined_latency": {
+        "n": 1067,
+        "mean_us": 110249.473,
+        "max_us": 7226586,
+        "p95_us": 36034,
+        "p99_us": 3719583
+      },
+      "budget_overrun_rows": 1567,
+      "max_budget_overrun_us": 27438,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3532460,
+          "charged_us": 2904394,
+          "charged_pct_of_budget": 82.22
+        },
+        "perception": {
+          "budget_us": 6690710,
+          "charged_us": 5492391,
+          "charged_pct_of_budget": 82.09
+        },
+        "cooperative": {
+          "budget_us": 1806800,
+          "charged_us": 445549,
+          "charged_pct_of_budget": 24.66
+        },
+        "mapping": {
+          "budget_us": 2030030,
+          "charged_us": 507788,
+          "charged_pct_of_budget": 25.014
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 440,
+        "max_us": 800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11260,
+        "max_us": 13100,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 11700,
+        "max_us": 13300,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2404000,
+          "charged_us": 1000,
+          "charged_pct_of_budget": 0.042
+        },
+        "perception": {
+          "budget_us": 6010000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 1202000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 2404000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 440,
+        "max_us": 800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11260,
+        "max_us": 13100,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 11700,
+        "max_us": 13300,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3005000,
+          "charged_us": 1000,
+          "charged_pct_of_budget": 0.033
+        },
+        "perception": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 1559.2,
+        "max_us": 1918,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11260,
+        "max_us": 13100,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 12819.2,
+        "max_us": 14420,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2404000,
+          "charged_us": 1005,
+          "charged_pct_of_budget": 0.042
+        },
+        "perception": {
+          "budget_us": 6010000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 1202000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 2404000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_1",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 2515.8,
+        "max_us": 2875,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11260,
+        "max_us": 13100,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 13775.8,
+        "max_us": 15377,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3005000,
+          "charged_us": 1005,
+          "charged_pct_of_budget": 0.033
+        },
+        "perception": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 440,
+        "max_us": 800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11240,
+        "max_us": 13000,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 11680,
+        "max_us": 13200,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2404000,
+          "charged_us": 1000,
+          "charged_pct_of_budget": 0.042
+        },
+        "perception": {
+          "budget_us": 6010000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 1202000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 2404000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 440,
+        "max_us": 800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11240,
+        "max_us": 13000,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 11680,
+        "max_us": 13200,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3005000,
+          "charged_us": 1000,
+          "charged_pct_of_budget": 0.033
+        },
+        "perception": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 1368.8,
+        "max_us": 1709,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11240,
+        "max_us": 13000,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 12608.8,
+        "max_us": 14205,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2404000,
+          "charged_us": 1005,
+          "charged_pct_of_budget": 0.042
+        },
+        "perception": {
+          "budget_us": 6010000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 1202000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 2404000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_2",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 2173.8,
+        "max_us": 2513,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11240,
+        "max_us": 13000,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 13413.8,
+        "max_us": 15014,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3005000,
+          "charged_us": 1005,
+          "charged_pct_of_budget": 0.033
+        },
+        "perception": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 440,
+        "max_us": 800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11120,
+        "max_us": 12800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 11560,
+        "max_us": 13000,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2404000,
+          "charged_us": 1000,
+          "charged_pct_of_budget": 0.042
+        },
+        "perception": {
+          "budget_us": 6010000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 1202000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 2404000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 440,
+        "max_us": 800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11120,
+        "max_us": 12800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 11560,
+        "max_us": 13000,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3005000,
+          "charged_us": 1000,
+          "charged_pct_of_budget": 0.033
+        },
+        "perception": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "live",
+      "policy": "fixed",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 1025.6,
+        "max_us": 1367,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11120,
+        "max_us": 12800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 12145.6,
+        "max_us": 13654,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 2404000,
+          "charged_us": 1120,
+          "charged_pct_of_budget": 0.047
+        },
+        "perception": {
+          "budget_us": 6010000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 1202000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 2404000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    },
+    {
+      "endpoint": "Follower_3",
+      "mode": "live",
+      "policy": "adaptive",
+      "jobs_received": 5,
+      "jobs_completed": 5,
+      "local_successes": 5,
+      "local_misses": 0,
+      "safety_partition_misses": 0,
+      "combined_misses_received_only": 5,
+      "eba_received": 5,
+      "eba_local_misses": 0,
+      "eba_combined_misses_received_only": 5,
+      "ecu_latency": {
+        "n": 5,
+        "mean_us": 915.8,
+        "max_us": 1251,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "network_latency": {
+        "n": 5,
+        "mean_us": 11120,
+        "max_us": 12800,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "combined_latency": {
+        "n": 5,
+        "mean_us": 12035.8,
+        "max_us": 13582,
+        "p95_us": null,
+        "p99_us": null
+      },
+      "budget_overrun_rows": 0,
+      "max_budget_overrun_us": 0,
+      "partition_budget_usage": {
+        "safety": {
+          "budget_us": 3005000,
+          "charged_us": 1071,
+          "charged_pct_of_budget": 0.036
+        },
+        "perception": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "cooperative": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        },
+        "mapping": {
+          "budget_us": 3005000,
+          "charged_us": 0,
+          "charged_pct_of_budget": 0.0
+        }
+      }
+    }
+  ]
+}

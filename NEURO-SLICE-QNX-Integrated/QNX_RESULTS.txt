@@ -1,0 +1,44 @@
+NEURO-SLICE QNX final integration results
+
+Actual target: QNX 8.0.0 x86-64, vm3 in VirtualBox.
+Target execution and CSV transfer used the QNX SDP qconn/GDB connection.
+Verified 16 runs and 42,656 job records.
+All eight QNX model runs matched the Windows deterministic reference.
+
+LIVE RECORDED-NETWORK REPLAY
+Endpoint    Policy     Local ECU misses   Combined misses*    Mean ECU us**   ECU overruns
+Follower_1  fixed                  0/5                5/5          1559.2             0
+Follower_1  adaptive               0/5                5/5          2515.8             0
+Follower_2  fixed                  0/5                5/5          1368.8             0
+Follower_2  adaptive               0/5                5/5          2173.8             0
+Follower_3  fixed                  0/5                5/5          1025.6             0
+Follower_3  adaptive               0/5                5/5           915.8             0
+EDGE        fixed           9929/10649        10609/10649         46048.1          2432
+EDGE        adaptive        9609/10649        10641/10649         18031.8          1567
+
+* Combined deadline misses are among received packets only.
+** Mean ECU response time uses completed jobs and includes waiting.
+
+Both policies met all 15 local follower ECU deadlines. All 15 received
+alerts had already missed the 3 ms end-to-end deadline before ECU processing.
+Adaptive reduced local EDGE misses, while its combined misses increased.
+
+NATIVE QNX PRIORITY TEST
+Both threads ran on CPU 0 with actual SCHED_FIFO priorities read back.
+equal_priority: priorities 10/10, observed emergency response 6344.5 us, expected order verified.
+emergency_priority: priorities 10/20, observed emergency response 6.8 us, expected order verified.
+With equal priorities the emergency thread ran after the background thread finished.
+At priority 20 the emergency thread ran before the priority-10 background thread resumed.
+These are observations from a bounded synthetic native test on the VM.
+
+LIVE SYNTHETIC FOUR-WORKER STRESS (separate workload)
+   light ( 35% per worker): 15/144 total misses, 14/24 emergency misses, 9 verified emergency interruptions, 9 interrupted jobs resumed.
+  medium ( 65% per worker): 77/144 total misses, 12/24 emergency misses, 11 verified emergency interruptions, 11 interrupted jobs resumed.
+   heavy ( 95% per worker): 81/144 total misses, 12/24 emergency misses, 10 verified emergency interruptions, 10 interrupted jobs resumed.
+overload (125% per worker): 132/144 total misses, 14/24 emergency misses, 10 verified emergency interruptions, 10 interrupted jobs resumed.
+
+HANDOFF
+qnx_status.json contains the dashboard payload. The Flask and SUMO readers
+remain for teammate-side testing. The braking CSVs are derived replay
+candidates using actual QNX finish times. They preserve late status.
+See START_HERE_FINAL.txt for file paths and reproduction steps.

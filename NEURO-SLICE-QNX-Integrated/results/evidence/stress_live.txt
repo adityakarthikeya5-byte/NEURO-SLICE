@@ -1,0 +1,30 @@
+MsgNak received - resending
+Remote target is little-endian
+Remote: /tmp/neuro_aux_0902a1a069_stress
+[New pid 827394 tid 1]
+[New pid 827394 tid 2]
+[New pid 827394 tid 3]
+[New pid 827394 tid 4]
+[New pid 827394 tid 5]
+light (35% nominal background per ECU) | workers=4 | misses=15/144 | safety=14/24 | emergency interruptions=9
+
+warning: Thread pid 827394 tid 2 already exists!
+warning: Thread pid 827394 tid 3 already exists!
+warning: Thread pid 827394 tid 4 already exists!
+warning: Thread pid 827394 tid 5 already exists!
+medium (65% nominal background per ECU) | workers=4 | misses=77/144 | safety=12/24 | emergency interruptions=11
+
+warning: Thread pid 827394 tid 2 already exists!
+warning: Thread pid 827394 tid 3 already exists!
+warning: Thread pid 827394 tid 4 already exists!
+warning: Thread pid 827394 tid 5 already exists!
+heavy (95% nominal background per ECU) | workers=4 | misses=81/144 | safety=12/24 | emergency interruptions=10
+
+warning: Thread pid 827394 tid 2 already exists!
+warning: Thread pid 827394 tid 3 already exists!
+warning: Thread pid 827394 tid 4 already exists!
+warning: Thread pid 827394 tid 5 already exists!
+overload (125% nominal background per ECU) | workers=4 | misses=132/144 | safety=14/24 | emergency interruptions=10
+
+[Inferior 1 (pid 827394) exited normally]
+No inferior.

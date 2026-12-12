@@ -1,0 +1,81 @@
+NEURO-SLICE final QNX integration
+=================================
+
+This package contains actual recorded-network replay results from QNX 8.0
+x86-64 on vm3 (VirtualBox). The QNX SDP GDB/qconn connection ran and retrieved
+the tests. The Windows deterministic model was only a cross-check.
+
+Main files
+  QNX_RESULTS.txt                 Verified result summary for the report
+  qnx_status.json                 Dashboard handoff JSON
+  results/Follower_1 through _3   Model and live fixed/adaptive CSV pairs
+  results/EDGE                   Separate edge-server workload and CSV pairs
+  results/verified_metrics.json   Latency, EBA, CPU budget and overrun metrics
+  results/evidence/              Target console transcripts, including QNX uname
+  results/native/                Native SCHED_FIFO same-core priority comparison
+  results/stress/                Four-worker synthetic stress model/live results
+  results/qnx_braking_commands.csv
+                                 One derived command candidate per finished EBA
+  results/qnx_braking_first_live_fixed.csv
+  results/qnx_braking_first_live_adaptive.csv
+                                 Earliest completed command per follower/policy
+
+Workflow and scope
+  Recorded ns-3/5G-LENA reception data -> per-endpoint workload -> QNX C
+  scheduler -> audited CSVs -> dashboard JSON and proposed SUMO command inputs.
+
+  The supplied manifest identifies four_slice_received.csv as the original
+  static baseline. The raw trace, network drop counts, and teammate's Flask
+  and SUMO readers were outside the supplied archives. ECU work is modeled
+  CPU demand exercised on a live QNX worker. CPU adaptive budgets use recent
+  demand and are independent of PPO radio-resource allocations.
+
+Dashboard handoff
+  Give qnx_status.json to the dashboard owner. The supplied README names
+  simulations/sumo/qnx_status.json as its intended location. Have the owner
+  verify that Flask displays the 16 mode/policy/endpoint records. The EBA
+  and combined failure counts use received packets as their denominator.
+  Combine network loss counts from the network experiment when computing
+  delivery reliability over all transmitted packets.
+
+SUMO handoff
+  Use one first-command CSV at a time, selecting its policy intentionally.
+  command_time_us is the absolute replay time in microseconds, on the same
+  epoch as the original network trace. Join receiver to the SUMO vehicle ID.
+  Apply BRAKE at or after the command time using the receiver's simulation
+  clock. Keep end_to_end_on_time visible even if a late command is replayed
+  for the demonstration. SUMO consumption still needs teammate-side testing.
+  These rows are simulated commands for offline replay.
+
+Reproduce on Windows, from the project root
+  1. In an SDP-initialized terminal build the two integrated executables:
+       qcc -Vgcc_ntox86_64 -std=c99 -O2 -Wall -Wextra -Werror qnx/ecu_replay.c controller/qnx_budget_replay.c -o qnx/bin/ecu_replay-x86_64
+       qcc -Vgcc_ntox86_64 -std=c99 -O2 -Wall -Wextra -Werror qnx/native_priority.c -o qnx/bin/native_priority-x86_64
+     The packaged stress executable can be rebuilt with the same options
+     and stress/ecu_stress.c as the source.
+  2. With vm3 running and qconn reachable, create a fresh local results folder
+     by running the command below. Replace the IP if vm3's address changed.
+       python -B tools/run_qnx_host.py 192.168.56.101:8000 --results new_results
+  3. Run the separate native priority and synthetic stress tests:
+       python -B tools/run_qnx_extras.py 192.168.56.101:8000 --results new_results
+  4. Audit and export:
+       python -B tools/audit_network_replay.py new_results
+       python -B tools/export_report.py qnx/data new_results --target "QNX 8.0 x86-64 VirtualBox vm3" --out new_results/qnx_status.json
+     To audit the shipped CSVs directly, use:
+       python -B tools/audit_network_replay.py results
+     This writes refreshed metrics and braking candidates in results/.
+
+Momentics
+  The .project and .cproject files are included. Import through Existing
+  Projects into Workspace and select vm3 in the launch configuration.
+  The shared launch files disable executable auto-pick. Use Disable auto build
+  if running the prebuilt executable. The follower demo needs the Follower_1
+  workload.csv and budgets.csv under /tmp/neuro-integrated/Follower_1.
+  The stress and native test launch files generate their own workloads.
+
+Report notes
+  The native test verifies actual QNX FIFO priorities on a common CPU. It is
+  separate from the single-worker integrated replay. The stress test uses a
+  separate synthetic workload. Console transcripts document the target
+  runs. The host-side verification cross-checks CSVs and native event order.
+  Validation is for this QNX VM and recorded-data setup.

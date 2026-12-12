@@ -1,0 +1,5 @@
+load,nominal_background_percent,workers,jobs,deadline_failures,emergency_jobs,emergency_failures,interruptions
+light,35,4,144,15,24,14,9
+medium,65,4,144,77,24,12,11
+heavy,95,4,144,81,24,12,10
+overload,125,4,144,132,24,14,10

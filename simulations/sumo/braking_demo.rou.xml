@@ -1,0 +1,75 @@
+
+<routes>
+
+    <vType id="demo_car"
+           accel="2.6"
+           decel="4.5"
+           length="5"
+           width="1.8"
+           minGap="12"
+           tau="1.0"
+           maxSpeed="20"
+           speedFactor="1"
+           sigma="0"
+           guiShape="passenger"
+           color="0,0,255"/>
+
+    <route id="highway" edges="E0"/>
+
+    <vehicle id="Emergency_Car"
+             type="demo_car"
+             route="highway"
+             depart="0"
+             departLane="0"
+             departPos="180"
+             departSpeed="20"/>
+
+    <vehicle id="Follower_1"
+             type="demo_car"
+             route="highway"
+             depart="0"
+             departLane="0"
+             departPos="135"
+             departSpeed="20"/>
+
+    <vehicle id="Follower_2"
+             type="demo_car"
+             route="highway"
+             depart="0"
+             departLane="0"
+             departPos="90"
+             departSpeed="20"/>
+
+    <vehicle id="Follower_3"
+             type="demo_car"
+             route="highway"
+             depart="0"
+             departLane="0"
+             departPos="45"
+             departSpeed="20"/>
+
+    <vehicle id="Other_Car_1"
+             type="demo_car"
+             route="highway"
+             depart="0"
+             departLane="1"
+             departPos="157.5"
+             departSpeed="20"/>
+
+    <vehicle id="Other_Car_2"
+             type="demo_car"
+             route="highway"
+             depart="0"
+             departLane="1"
+             departPos="112.5"
+             departSpeed="20"/>
+
+    <vehicle id="Other_Car_3"
+             type="demo_car"
+             route="highway"
+             depart="0"
+             departLane="1"
+             departPos="67.5"
+             departSpeed="20"/>
+
+</routes>

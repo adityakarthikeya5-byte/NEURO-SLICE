@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<launchConfiguration type="com.qnx.tools.ide.qde.ui.QDELaunch">
+  <stringAttribute key="org.eclipse.cdt.launch.PROGRAM_NAME" value="stress/ecu_stress-x86_64" />
+  <stringAttribute key="org.eclipse.cdt.launch.PROGRAM_ARGUMENTS" value="live all /tmp/neuro_stress_demo" />
+  <stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="NEURO-SLICE-QNX-Integrated" />
+  <stringAttribute key="org.eclipse.cdt.launch.PROJECT_BUILD_CONFIG_ID_ATTR" value="com.qnx.qcc.toolChain.1850102031" />
+  <stringAttribute key="org.eclipse.cdt.launch.PROJECT_BUILD_CONFIG_ID_ATTR.run" value="com.qnx.qcc.toolChain.1850102031" />
+  <stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_ID" value="gdb" />
+  <stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_START_MODE" value="run" />
+  <stringAttribute key="com.qnx.tools.ide.qde.core.DIR_UPLOAD" value="/tmp" />
+  <booleanAttribute key="auto_pick_program" value="false" />
+  <booleanAttribute key="org.eclipse.cdt.launch.PROJECT_BUILD_CONFIG_AUTO_ATTR" value="false" />
+  <booleanAttribute key="com.qnx.tools.ide.qde.core.CLEAN_TARGET" value="false" />
+  <booleanAttribute key="com.qnx.tools.ide.qde.core.USE_UNIQ_NAME" value="true" />
+  <booleanAttribute key="com.qnx.tools.ide.qde.core.DO_UPLOAD" value="true" />
+  <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+    <listEntry value="/NEURO-SLICE-QNX-Integrated" />
+  </listAttribute>
+  <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+    <listEntry value="4" />
+  </listAttribute>
+</launchConfiguration>

@@ -1,0 +1,78 @@
+﻿"""Offline ns-3 emergency-alert replay in SUMO; simulation only."""
+import argparse
+import csv
+import json
+import math
+import os
+import sys
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+if os.environ.get('SUMO_HOME'):
+    sys.path.insert(0, str(Path(os.environ['SUMO_HOME']) / 'tools'))
+import traci
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument('--input', default='four_slice_received.csv')
+    p.add_argument('--headless', action='store_true')
+    a = p.parse_args()
+    followers = {str(i): f'Follower_{i}' for i in range(1, 4)}
+    alerts = {}
+    with (BASE / a.input).open(newline='') as f:
+        for r in csv.DictReader(f):
+            if r['traffic_type'] != 'EBA' or r['receiver'] not in followers:
+                continue
+            v = followers[r['receiver']]
+            rx = float(r['rx_ms'])
+            if not math.isfinite(rx) or rx < 12000:
+                continue
+            if v not in alerts or rx < alerts[v]['rx_ms']:
+                alerts[v] = {'rx_ms': rx, 'delay_ms': float(r['delay_ms']), 'status': r['status']}
+    if not alerts:
+        print('WARNING: no follower EBA receptions; no network-triggered follower braking will be issued.')
+    exe = 'sumo' if a.headless else 'sumo-gui'
+    cmd = [exe, '-c', str(BASE/'neuro_slice.sumocfg'), '-r', str(BASE/'braking_demo.rou.xml'), '--step-length', '0.01', '--end', '20']
+    if not a.headless:
+        cmd += ['--start', '--delay', '20']
+    step = 0.01
+    applied = {}
+    lead_applied = False
+    observed = set()
+    collisions = set()
+    traci.start(cmd)
+    try:
+        with (BASE/'network_braking_results.csv').open('w', newline='') as f:
+            w = csv.writer(f)
+            w.writerow(['time_s','vehicle_id','speed_kmh','acceleration_mps2','lane_position_m','lane_id','state','network_rx_ms','network_delay_ms','deadline_status'])
+            while traci.simulation.getTime() < 20 - 1e-8:
+                traci.simulationStep()
+                t = traci.simulation.getTime()
+                ids = set(traci.vehicle.getIDList())
+                observed.update(ids)
+                collisions.update(traci.simulation.getCollidingVehiclesIDList())
+                if not lead_applied and t >= 12 and 'Emergency_Car' in ids:
+                    traci.vehicle.slowDown('Emergency_Car', 0, 3.0)
+                    lead_applied = True
+                    print(f'Lead braking command at {t:.3f} s')
+                for v, r in alerts.items():
+                    if v in ids and v not in applied and t*1000+1e-6 >= r['rx_ms']:
+                        # A late alert triggers an illustrative replay command, not a real safety decision.
+                        traci.vehicle.slowDown(v, 0, 3.0)
+                        applied[v] = t*1000
+                        print(f'{v}: alert at {r["rx_ms"]:.3f} ms, command at {t*1000:.3f} ms, {r["status"]}')
+                for v in sorted(ids):
+                    r = alerts.get(v) if v in applied else None
+                    state = 'NETWORK_BRAKE' if r else ('LEAD_BRAKE' if v=='Emergency_Car' and lead_applied else 'NORMAL_CAR_FOLLOWING')
+                    w.writerow([round(t,3), v, traci.vehicle.getSpeed(v)*3.6, traci.vehicle.getAcceleration(v), traci.vehicle.getLanePosition(v), traci.vehicle.getLaneID(v), state, r['rx_ms'] if r else '', r['delay_ms'] if r else '', r['status'] if r else ''])
+    finally:
+        traci.close()
+    summary = {'source': a.input, 'mode':'offline network timestamp replay, simulation only', 'lead_braking_command_issued':lead_applied,'followers':{v:{'first_alert':alerts.get(v),'command_ms':applied.get(v)} for v in followers.values()},'observed_vehicles':sorted(observed),'collision_vehicle_ids':sorted(collisions),'step_ms':step*1000}
+    (BASE/'network_braking_summary.json').write_text(json.dumps(summary,indent=2))
+    print(json.dumps(summary,indent=2))
+    print('Saved network_braking_results.csv and network_braking_summary.json')
+
+if __name__=='__main__':
+    main()
+

@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "episodes": 5,
+  "avg_reward": -1061.5,
+  "policy": "PPO Actor-Critic"
+}

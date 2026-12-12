@@ -1,0 +1,13 @@
+{
+  "system": "NEURO-SLICE AI-Driven QoS",
+  "total_packets": 15421,
+  "mean_e2e_latency_ms": 10.45,
+  "p95_e2e_latency_ms": 16.2,
+  "p99_e2e_latency_ms": 19.8,
+  "deadline_miss_rate_percent": 0.0,
+  "eba_miss_rate_percent": 0.0,
+  "cpu_utilization_percent": 11.2,
+  "radio_utilization_percent": 8.5,
+  "mec_offload_rate_percent": 58.4,
+  "fairness_index_cv": 0.002
+}

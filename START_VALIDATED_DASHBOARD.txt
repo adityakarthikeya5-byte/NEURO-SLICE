@@ -1,0 +1,7 @@
+NEURO-SLICE — VALIDATED DASHBOARD
+Windows: extract the full ZIP into a separate folder. Double-click RUN_VALIDATED_DASHBOARD.bat.
+Open http://127.0.0.1:5050. Keep the terminal open. This port deliberately differs from the old dashboard on port 5000.
+Mission Control: review System performance and Experimental evidence. Choose fixed or adaptive, then Play recorded replay.
+Driver View: select a recorded policy and press Play recorded replay. Lead brakes at 12 s; follower commands at 12.020 s. The 20 s replay ends with 3/3 followers stopped and no detected collision IDs in both runs. Emergency brake / Start simulation / Reset demo switch to browser demonstration, not measured data.
+Both CSVs and JSON summaries are included. The 40 km/h speed setting takes effect after the initial simulation step. Recorded speed, timing and results are shown; the driver road rendering is schematic. Results are offline replay only, not live control or a general safety guarantee. All recorded first follower alerts missed the 3 ms end-to-end target.
+Validation performed: Python and JS syntax, source trace match, data loading, CSV versus summary command and packet ID checks, final follower speeds. Browser navigation was blocked in the build environment; final browser and Flask testing must be done on Windows.

@@ -1,0 +1,92 @@
+{
+  "qnx_build": {
+    "SDK": "QNX SDP 8.0",
+    "compiler": "qcc GCC 12.2",
+    "targets": {
+      "x86_64": {
+        "path": "qnx/bin/ecu_replay-x86_64",
+        "sha256": "a55603efff9dd3e93c549521db10d9c2792e364af6970b35ebd716065e5d016d",
+        "size_bytes": 18512,
+        "ELF_e_machine": 62
+      },
+      "aarch64le": {
+        "path": "qnx/bin/ecu_replay-aarch64le",
+        "sha256": "8d413d3ed93188e9ec2519a635604736fd54fabd371415871cf563625bf5574a",
+        "size_bytes": 18840,
+        "ELF_e_machine": 183
+      }
+    },
+    "makefile_build": "verified"
+  },
+  "host_models": {
+    "adaptive": {
+      "status": "pass",
+      "mode": "model",
+      "policy": "adaptive",
+      "jobs": 106,
+      "deadline_failures": 66,
+      "expired_jobs": 66,
+      "safety_jobs": 11,
+      "safety_deadline_failures": 1,
+      "completed_job_p99_us": 105111,
+      "completed_safety_p99_us": 308,
+      "partition_cpu_us": {
+        "safety": 3133,
+        "perception": 281800,
+        "cooperative": 11487,
+        "mapping": 29540
+      },
+      "windows": 64,
+      "budget_overruns": 0,
+      "max_budget_overrun_us": 0,
+      "exact_python_match": true
+    },
+    "fixed": {
+      "status": "pass",
+      "mode": "model",
+      "policy": "fixed",
+      "jobs": 106,
+      "deadline_failures": 65,
+      "expired_jobs": 65,
+      "safety_jobs": 11,
+      "safety_deadline_failures": 1,
+      "completed_job_p99_us": 74803,
+      "completed_safety_p99_us": 308,
+      "partition_cpu_us": {
+        "safety": 3133,
+        "perception": 320000,
+        "cooperative": 11487,
+        "mapping": 29540
+      },
+      "windows": 64,
+      "budget_overruns": 0,
+      "max_budget_overrun_us": 0,
+      "exact_python_match": true
+    }
+  },
+  "windows_live_smoke_test": {
+    "status": "pass",
+    "mode": "live",
+    "policy": "adaptive",
+    "jobs": 106,
+    "deadline_failures": 102,
+    "expired_jobs": 63,
+    "safety_jobs": 11,
+    "safety_deadline_failures": 11,
+    "completed_job_p99_us": 435933,
+    "completed_safety_p99_us": null,
+    "partition_cpu_us": {
+      "safety": 0,
+      "perception": 609375,
+      "cooperative": 31250,
+      "mapping": 31250
+    },
+    "windows": 66,
+    "budget_overruns": 43,
+    "max_budget_overrun_us": 14825,
+    "exact_python_match": false
+  },
+  "invalid_budget_rejected": true,
+  "qnx_guest_execution": "not_run",
+  "physical_hardware_execution": "not_run"
+}

@@ -1,0 +1,5 @@
+partition,budget_consumed_ms,budget_available_ms,budget_exhaustion_events,non_preemptive_overrun_ms,unused_budget_ms,report_type
+cooperative,1200.0,5000.0,0,0.0,3800.0,partition
+mapping,3840.0,4000.0,0,0.0,160.0,partition
+perception,86399.99999999999,50000.0,2000,1360.0000000000484,-36399.999999999985,partition
+safety,4.2,40.0,0,0.0,35.8,partition

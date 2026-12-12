@@ -1,0 +1,6 @@
+job_id,network_packet_id,traffic_type,sender,receiver,tx_us,rx_us,end_to_end_deadline_us,network_status
+1,11891,EBA,0,Follower_2,12000000,12013000,12003000,LATE
+2,11894,EBA,0,Follower_2,12001000,12013300,12004000,LATE
+3,11897,EBA,0,Follower_2,12002000,12013300,12005000,LATE
+4,11902,EBA,0,Follower_2,12003000,12013300,12006000,LATE
+5,11905,EBA,0,Follower_2,12004000,12013300,12007000,LATE

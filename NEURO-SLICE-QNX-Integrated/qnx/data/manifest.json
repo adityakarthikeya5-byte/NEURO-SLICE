@@ -1,0 +1,25 @@
+{
+  "source": "four_slice_received.csv",
+  "sha256": "e42c417295b2824f85700c0244565345a3f132fc628e01415c9910580e8728ab",
+  "cpu_rate_bits_per_ms": 10000,
+  "deadline_policy": "local ECU deadline = receive time + original class deadline; combined deadline = original transmit time + original class deadline",
+  "budget_policy": "previous 10 ms received CPU demand, 10% floor each, 60% demand-proportional; equal when no previous demand",
+  "endpoints": {
+    "EDGE": {
+      "received_jobs": 10649,
+      "eba_jobs": 0
+    },
+    "Follower_1": {
+      "received_jobs": 5,
+      "eba_jobs": 5
+    },
+    "Follower_2": {
+      "received_jobs": 5,
+      "eba_jobs": 5
+    },
+    "Follower_3": {
+      "received_jobs": 5,
+      "eba_jobs": 5
+    }
+  }
+}

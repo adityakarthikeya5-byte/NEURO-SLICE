@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "mode": "model",
+  "loads": {
+    "light": {
+      "nominal_background_percent": 35,
+      "workers": 4,
+      "jobs": 144,
+      "deadline_failures": 0,
+      "emergency_jobs": 24,
+      "emergency_failures": 0,
+      "interruptions": 24,
+      "interrupted_jobs_resumed": 24,
+      "resumed_interruptions": 24,
+      "completed_emergency_p99_us": 400,
+      "completed_background_p99_us": 3850
+    },
+    "medium": {
+      "nominal_background_percent": 65,
+      "workers": 4,
+      "jobs": 144,
+      "deadline_failures": 0,
+      "emergency_jobs": 24,
+      "emergency_failures": 0,
+      "interruptions": 24,
+      "interrupted_jobs_resumed": 24,
+      "resumed_interruptions": 24,
+      "completed_emergency_p99_us": 400,
+      "completed_background_p99_us": 6850
+    },
+    "heavy": {
+      "nominal_background_percent": 95,
+      "workers": 4,
+      "jobs": 144,
+      "deadline_failures": 0,
+      "emergency_jobs": 24,
+      "emergency_failures": 0,
+      "interruptions": 24,
+      "interrupted_jobs_resumed": 24,
+      "resumed_interruptions": 24,
+      "completed_emergency_p99_us": 400,
+      "completed_background_p99_us": 9850
+    },
+    "overload": {
+      "nominal_background_percent": 125,
+      "workers": 4,
+      "jobs": 144,
+      "deadline_failures": 108,
+      "emergency_jobs": 24,
+      "emergency_failures": 0,
+      "interruptions": 24,
+      "interrupted_jobs_resumed": 24,
+      "resumed_interruptions": 24,
+      "completed_emergency_p99_us": 400,
+      "completed_background_p99_us": 17850
+    }
+  }
+}

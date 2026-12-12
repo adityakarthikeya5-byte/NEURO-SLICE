@@ -1,0 +1,15 @@
+MsgNak received - resending
+Remote target is little-endian
+Remote: /tmp/neuro_int_121311_6778ea_ecu
+[New pid 778242 tid 1]
+[New pid 778242 tid 2]
+Completed live / adaptive audit with 10649 jobs and 1406 windows
+
+ECU deadline failures: 9609/10649
+
+Safety deadline failures: 4219/5040
+
+Partition budget overruns: 1567
+
+[Inferior 1 (pid 778242) exited normally]
+No inferior.

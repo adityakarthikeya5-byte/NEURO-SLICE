@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?>
+<cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="com.qnx.qcc.toolChain.1850102031">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.qnx.qcc.toolChain.1850102031" moduleId="org.eclipse.cdt.core.settings" name="x86_64-debug">
+				<externalSettings />
+				<extensions>
+					<extension id="com.qnx.tools.ide.qde.core.QDEBynaryParser" point="org.eclipse.cdt.core.BinaryParser" />
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.systembuilder.cdt.core.errorparser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.qde.core.QDELinkerErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.qde.core.QdeExtraMakeErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildProperties="" errorParsers="org.eclipse.cdt.core.GASErrorParser;org.eclipse.cdt.core.GLDErrorParser;com.qnx.tools.ide.qde.core.QDELinkerErrorParser;com.qnx.tools.ide.qde.core.QdeExtraMakeErrorParser;com.qnx.tools.ide.systembuilder.cdt.core.errorparser" id="com.qnx.qcc.toolChain.1850102031" name="x86_64-debug" parent="org.eclipse.cdt.build.core.emptycfg">
+					<folderInfo id="com.qnx.qcc.toolChain.1850102031.2067288584" name="/" resourcePath="">
+						<toolChain id="com.qnx.qcc.toolChain.1934554642" name="QNX QCC" superClass="com.qnx.qcc.toolChain">
+							<option id="com.qnx.qcc.option.os.1905024147" name="Target OS:" superClass="com.qnx.qcc.option.os" />
+							<option id="com.qnx.qcc.option.cpu.304144286" name="Target CPU:" superClass="com.qnx.qcc.option.cpu" />
+							<option id="com.qnx.qcc.option.compiler.988613252" name="Compiler:" superClass="com.qnx.qcc.option.compiler" />
+							<option id="com.qnx.qcc.option.runtime.160675987" name="C++ Runtime:" superClass="com.qnx.qcc.option.runtime" />
+							<option id="com.qnx.qcc.option.buildtype.1317547973" name="Build Type:" superClass="com.qnx.qcc.option.buildtype" />
+							<targetPlatform archList="all" binaryParser="com.qnx.tools.ide.qde.core.QDEBynaryParser" id="com.qnx.qcc.targetPlatform.1897635648" osList="all" superClass="com.qnx.qcc.targetPlatform" />
+							<builder id="cdt.managedbuild.target.gnu.builder.base.659539796" managedBuildOn="false" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" superClass="cdt.managedbuild.target.gnu.builder.base" buildPath="${workspace_loc:/NEURO-SLICE-QNX-Integrated}" />
+							<tool id="com.qnx.qcc.tool.compiler.407913454" name="QCC Compiler" superClass="com.qnx.qcc.tool.compiler">
+								<option id="com.qnx.qcc.option.compiler.optlevel.1798720970" superClass="com.qnx.qcc.option.compiler.optlevel" value="com.qnx.qcc.option.compiler.optlevel.0" valueType="enumerated" />
+								<inputType id="com.qnx.qcc.inputType.compiler.1913958055" superClass="com.qnx.qcc.inputType.compiler" />
+							</tool>
+							<tool id="com.qnx.qcc.tool.assembler.1807360521" name="QCC Assembler" superClass="com.qnx.qcc.tool.assembler">
+								<inputType id="com.qnx.qcc.inputType.assembler.854965484" superClass="com.qnx.qcc.inputType.assembler" />
+							</tool>
+							<tool id="com.qnx.qcc.tool.linker.492643613" name="QCC Linker" superClass="com.qnx.qcc.tool.linker" />
+							<tool id="com.qnx.qcc.tool.archiver.705307546" name="QCC Archiver" superClass="com.qnx.qcc.tool.archiver" />
+						</toolChain>
+					</folderInfo>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings" />
+		</cconfiguration>
+		<cconfiguration id="com.qnx.qcc.toolChain.1850102032">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.qnx.qcc.toolChain.1850102032" moduleId="org.eclipse.cdt.core.settings" name="x86_64-release">
+				<externalSettings />
+				<extensions>
+					<extension id="com.qnx.tools.ide.qde.core.QDEBynaryParser" point="org.eclipse.cdt.core.BinaryParser" />
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.systembuilder.cdt.core.errorparser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.qde.core.QDELinkerErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.qde.core.QdeExtraMakeErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildProperties="" errorParsers="org.eclipse.cdt.core.GASErrorParser;org.eclipse.cdt.core.GLDErrorParser;com.qnx.tools.ide.qde.core.QDELinkerErrorParser;com.qnx.tools.ide.qde.core.QdeExtraMakeErrorParser;com.qnx.tools.ide.systembuilder.cdt.core.errorparser" id="com.qnx.qcc.toolChain.1850102032" name="x86_64-release" parent="org.eclipse.cdt.build.core.emptycfg">
+					<folderInfo id="com.qnx.qcc.toolChain.1850102032.812813605" name="/" resourcePath="">
+						<toolChain id="com.qnx.qcc.toolChain.1969000470" name="QNX QCC" superClass="com.qnx.qcc.toolChain">
+							<option id="com.qnx.qcc.option.os.703213973" name="Target OS:" superClass="com.qnx.qcc.option.os" />
+							<option id="com.qnx.qcc.option.cpu.2085905463" name="Target CPU:" superClass="com.qnx.qcc.option.cpu" />
+							<option id="com.qnx.qcc.option.compiler.1602831363" name="Compiler:" superClass="com.qnx.qcc.option.compiler" />
+							<option id="com.qnx.qcc.option.runtime.708465518" name="C++ Runtime:" superClass="com.qnx.qcc.option.runtime" />
+							<option id="com.qnx.qcc.option.buildtype.950114033" name="Build Type:" superClass="com.qnx.qcc.option.buildtype" value="release" valueType="enumerated" />
+							<targetPlatform archList="all" binaryParser="com.qnx.tools.ide.qde.core.QDEBynaryParser" id="com.qnx.qcc.targetPlatform.1868415224" osList="all" superClass="com.qnx.qcc.targetPlatform" />
+							<builder id="cdt.managedbuild.target.gnu.builder.base.1958274852" managedBuildOn="false" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" superClass="cdt.managedbuild.target.gnu.builder.base" buildPath="${workspace_loc:/NEURO-SLICE-QNX-Integrated}" />
+							<tool id="com.qnx.qcc.tool.compiler.541377674" name="QCC Compiler" superClass="com.qnx.qcc.tool.compiler">
+								<option id="com.qnx.qcc.option.compiler.optlevel.986537463" superClass="com.qnx.qcc.option.compiler.optlevel" value="com.qnx.qcc.option.compiler.optlevel.0" valueType="enumerated" />
+								<inputType id="com.qnx.qcc.inputType.compiler.1343493968" superClass="com.qnx.qcc.inputType.compiler" />
+							</tool>
+							<tool id="com.qnx.qcc.tool.assembler.580915649" name="QCC Assembler" superClass="com.qnx.qcc.tool.assembler">
+								<inputType id="com.qnx.qcc.inputType.assembler.945591364" superClass="com.qnx.qcc.inputType.assembler" />
+							</tool>
+							<tool id="com.qnx.qcc.tool.linker.40105316" name="QCC Linker" superClass="com.qnx.qcc.tool.linker" />
+							<tool id="com.qnx.qcc.tool.archiver.35273805" name="QCC Archiver" superClass="com.qnx.qcc.tool.archiver" />
+						</toolChain>
+					</folderInfo>
+				</configuration>
+			</storageModule>
+		</cconfiguration>
+		<cconfiguration id="com.qnx.qcc.toolChain.1850102033">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.qnx.qcc.toolChain.1850102033" moduleId="org.eclipse.cdt.core.settings" name="aarch64le-debug">
+				<externalSettings />
+				<extensions>
+					<extension id="com.qnx.tools.ide.qde.core.QDEBynaryParser" point="org.eclipse.cdt.core.BinaryParser" />
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.systembuilder.cdt.core.errorparser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.qde.core.QDELinkerErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="com.qnx.tools.ide.qde.core.QdeExtraMakeErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildProperties="" errorParsers="org.eclipse.cdt.core.GASErrorParser;org.eclipse.cdt.core.GLDErrorParser;com.qnx.tools.ide.qde.core.QDELinkerErrorParser;com.qnx.tools.ide.qde.core.QdeExtraMakeErrorParser;com.qnx.tools.ide.systembuilder.cdt.core.errorparser" id="com.qnx.qcc.toolChain.1850102033" name="aarch64le-debug" parent="org.eclipse.cdt.build.core.emptycfg">
+					<folderInfo id="com.qnx.qcc.toolChain.1850102033.2067288584" name="/" resourcePath="">
+						<toolChain id="com.qnx.qcc.toolChain.1934554642.arm" name="QNX QCC" superClass="com.qnx.qcc.toolChain">
+							<option id="com.qnx.qcc.option.os.1905024147.arm" name="Target OS:" superClass="com.qnx.qcc.option.os" />
+							<option id="com.qnx.qcc.option.cpu.304144286.arm" name="Target CPU:" superClass="com.qnx.qcc.option.cpu" value="aarch64le" valueType="enumerated" />
+							<option id="com.qnx.qcc.option.compiler.988613252.arm" name="Compiler:" superClass="com.qnx.qcc.option.compiler" />
+							<option id="com.qnx.qcc.option.runtime.160675987.arm" name="C++ Runtime:" superClass="com.qnx.qcc.option.runtime" />
+							<option id="com.qnx.qcc.option.buildtype.1317547973.arm" name="Build Type:" superClass="com.qnx.qcc.option.buildtype" />
+							<targetPlatform archList="all" binaryParser="com.qnx.tools.ide.qde.core.QDEBynaryParser" id="com.qnx.qcc.targetPlatform.1897635648.arm" osList="all" superClass="com.qnx.qcc.targetPlatform" />
+							<builder id="cdt.managedbuild.target.gnu.builder.base.659539796.arm" managedBuildOn="false" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" superClass="cdt.managedbuild.target.gnu.builder.base" buildPath="${workspace_loc:/NEURO-SLICE-QNX-Integrated}" />
+							<tool id="com.qnx.qcc.tool.compiler.407913454.arm" name="QCC Compiler" superClass="com.qnx.qcc.tool.compiler">
+								<option id="com.qnx.qcc.option.compiler.optlevel.1798720970.arm" superClass="com.qnx.qcc.option.compiler.optlevel" value="com.qnx.qcc.option.compiler.optlevel.0" valueType="enumerated" />
+								<inputType id="com.qnx.qcc.inputType.compiler.1913958055.arm" superClass="com.qnx.qcc.inputType.compiler" />
+							</tool>
+							<tool id="com.qnx.qcc.tool.assembler.1807360521.arm" name="QCC Assembler" superClass="com.qnx.qcc.tool.assembler">
+								<inputType id="com.qnx.qcc.inputType.assembler.854965484.arm" superClass="com.qnx.qcc.inputType.assembler" />
+							</tool>
+							<tool id="com.qnx.qcc.tool.linker.492643613.arm" name="QCC Linker" superClass="com.qnx.qcc.tool.linker" />
+							<tool id="com.qnx.qcc.tool.archiver.705307546.arm" name="QCC Archiver" superClass="com.qnx.qcc.tool.archiver" />
+						</toolChain>
+					</folderInfo>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings" />
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="NEURO-SLICE-QNX-Integrated.null.1928313363" name="NEURO-SLICE-QNX-Integrated" />
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration">
+		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="" />
+		<scannerConfigBuildInfo instanceId="com.qnx.qcc.toolChain.1850102032">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="com.qnx.tools.ide.qde.managedbuilder.core.qccScannerInfo" />
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="com.qnx.qcc.toolChain.1850102031">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="com.qnx.tools.ide.qde.managedbuilder.core.qccScannerInfo" />
+		</scannerConfigBuildInfo>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders" />
+</cproject>

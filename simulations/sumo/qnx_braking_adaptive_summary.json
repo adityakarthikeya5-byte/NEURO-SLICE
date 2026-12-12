@@ -1,0 +1,52 @@
+{
+  "source": "qnx_braking_first_live_adaptive.csv",
+  "policy": "adaptive",
+  "mode": "offline QNX completion timestamp replay, simulation only",
+  "lead_braking_command_issued": true,
+  "followers": {
+    "Follower_1": {
+      "first_alert": {
+        "command_ms": 12015.377,
+        "status": "LATE",
+        "packet_id": "11890"
+      },
+      "command_ms": 12020.0
+    },
+    "Follower_2": {
+      "first_alert": {
+        "command_ms": 12015.014,
+        "status": "LATE",
+        "packet_id": "11891"
+      },
+      "command_ms": 12020.0
+    },
+    "Follower_3": {
+      "first_alert": {
+        "command_ms": 12013.582,
+        "status": "LATE",
+        "packet_id": "11892"
+      },
+      "command_ms": 12020.0
+    }
+  },
+  "observed_vehicles": [
+    "Emergency_Car",
+    "Follower_1",
+    "Follower_2",
+    "Follower_3",
+    "Other_Car_1",
+    "Other_Car_2",
+    "Other_Car_3"
+  ],
+  "collision_vehicle_ids": [],
+  "step_ms": 10.0,
+  "demo_speed_kmh": 40.0,
+  "stopped_vehicle_ids": [
+    "Emergency_Car",
+    "Follower_1",
+    "Follower_2",
+    "Follower_3"
+  ],
+  "missing_follower_commands": [],
+  "mobility_changed": true
+}

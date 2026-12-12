@@ -1,0 +1,99 @@
+{
+  "capacity_mbps": 100,
+  "decision_window_ms": 10,
+  "weight_change_l1": 46.27369436621666,
+  "train_range_ms": [
+    200,
+    46260
+  ],
+  "test_range_ms": [
+    56170,
+    66050
+  ],
+  "ppo": {
+    "generated": 18488,
+    "delivered_on_time": 14380,
+    "deadline_misses": 4108,
+    "pending_at_end": 0,
+    "miss_percent_resolved": 22.219818260493295,
+    "mean_on_time_radio_latency_ms": 20.962587453112352,
+    "by_class": {
+      "EBA": {
+        "generated": 0,
+        "delivered": 0,
+        "missed": 0,
+        "pending": 0
+      },
+      "CAM": {
+        "generated": 7206,
+        "delivered": 7206,
+        "missed": 0,
+        "pending": 0
+      },
+      "LiDAR": {
+        "generated": 9606,
+        "delivered": 5528,
+        "missed": 4078,
+        "pending": 0
+      },
+      "CPM": {
+        "generated": 1198,
+        "delivered": 1168,
+        "missed": 30,
+        "pending": 0
+      },
+      "HD Map": {
+        "generated": 478,
+        "delivered": 478,
+        "missed": 0,
+        "pending": 0
+      }
+    },
+    "boost_action_counts": {
+      "safety": 0,
+      "perception": 988,
+      "cooperative": 0,
+      "mapping": 0
+    }
+  },
+  "equal_allocation": {
+    "generated": 18488,
+    "delivered_on_time": 11253,
+    "deadline_misses": 7234,
+    "pending_at_end": 1,
+    "miss_percent_resolved": 39.13019959971872,
+    "mean_on_time_radio_latency_ms": 11.9685763796313,
+    "by_class": {
+      "EBA": {
+        "generated": 0,
+        "delivered": 0,
+        "missed": 0,
+        "pending": 0
+      },
+      "CAM": {
+        "generated": 7206,
+        "delivered": 7206,
+        "missed": 0,
+        "pending": 0
+      },
+      "LiDAR": {
+        "generated": 9606,
+        "delivered": 2371,
+        "missed": 7234,
+        "pending": 1
+      },
+      "CPM": {
+        "generated": 1198,
+        "delivered": 1198,
+        "missed": 0,
+        "pending": 0
+      },
+      "HD Map": {
+        "generated": 478,
+        "delivered": 478,
+        "missed": 0,
+        "pending": 0
+      }
+    }
+  }
+}

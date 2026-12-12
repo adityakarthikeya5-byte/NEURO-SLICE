@@ -1,0 +1,404 @@
+{
+  "2027": {
+    "original_ppo": {
+      "generated": 14868,
+      "delivered_on_time": 6840,
+      "deadline_misses": 7871,
+      "pending_at_end": 157,
+      "miss_percent_resolved": 53.50418054517028,
+      "mean_on_time_radio_latency_ms": 13.80156477051216,
+      "by_class": {
+        "EBA": {
+          "generated": 75,
+          "delivered": 20,
+          "missed": 55,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 4517,
+          "delivered": 2017,
+          "missed": 2431,
+          "pending": 69
+        },
+        "LiDAR": {
+          "generated": 919,
+          "delivered": 919,
+          "missed": 0,
+          "pending": 0
+        },
+        "CPM": {
+          "generated": 8752,
+          "delivered": 3399,
+          "missed": 5352,
+          "pending": 1
+        },
+        "HD Map": {
+          "generated": 605,
+          "delivered": 485,
+          "missed": 33,
+          "pending": 87
+        }
+      },
+      "boost_action_counts": {
+        "safety": 0,
+        "perception": 400,
+        "cooperative": 0,
+        "mapping": 0
+      }
+    },
+    "improved_ppo": {
+      "generated": 14868,
+      "delivered_on_time": 13987,
+      "deadline_misses": 781,
+      "pending_at_end": 100,
+      "miss_percent_resolved": 5.288461538461538,
+      "mean_on_time_radio_latency_ms": 9.800067595234536,
+      "by_class": {
+        "EBA": {
+          "generated": 75,
+          "delivered": 75,
+          "missed": 0,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 4517,
+          "delivered": 4470,
+          "missed": 28,
+          "pending": 19
+        },
+        "LiDAR": {
+          "generated": 919,
+          "delivered": 287,
+          "missed": 631,
+          "pending": 1
+        },
+        "CPM": {
+          "generated": 8752,
+          "delivered": 8652,
+          "missed": 99,
+          "pending": 1
+        },
+        "HD Map": {
+          "generated": 605,
+          "delivered": 503,
+          "missed": 23,
+          "pending": 79
+        }
+      },
+      "boost_action_counts": {
+        "safety": 204,
+        "perception": 0,
+        "cooperative": 192,
+        "mapping": 4
+      }
+    },
+    "equal_allocation": {
+      "generated": 14868,
+      "delivered_on_time": 8791,
+      "deadline_misses": 5973,
+      "pending_at_end": 104,
+      "miss_percent_resolved": 40.45651584936331,
+      "mean_on_time_radio_latency_ms": 11.600541462859756,
+      "by_class": {
+        "EBA": {
+          "generated": 75,
+          "delivered": 20,
+          "missed": 55,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 4517,
+          "delivered": 2843,
+          "missed": 1605,
+          "pending": 69
+        },
+        "LiDAR": {
+          "generated": 919,
+          "delivered": 436,
+          "missed": 483,
+          "pending": 0
+        },
+        "CPM": {
+          "generated": 8752,
+          "delivered": 4922,
+          "missed": 3830,
+          "pending": 0
+        },
+        "HD Map": {
+          "generated": 605,
+          "delivered": 570,
+          "missed": 0,
+          "pending": 35
+        }
+      }
+    }
+  },
+  "2028": {
+    "original_ppo": {
+      "generated": 14977,
+      "delivered_on_time": 6532,
+      "deadline_misses": 8423,
+      "pending_at_end": 22,
+      "miss_percent_resolved": 56.32230023403544,
+      "mean_on_time_radio_latency_ms": 23.85066525636031,
+      "by_class": {
+        "EBA": {
+          "generated": 100,
+          "delivered": 15,
+          "missed": 85,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 5334,
+          "delivered": 1786,
+          "missed": 3547,
+          "pending": 1
+        },
+        "LiDAR": {
+          "generated": 864,
+          "delivered": 847,
+          "missed": 0,
+          "pending": 17
+        },
+        "CPM": {
+          "generated": 7910,
+          "delivered": 3384,
+          "missed": 4524,
+          "pending": 2
+        },
+        "HD Map": {
+          "generated": 769,
+          "delivered": 500,
+          "missed": 267,
+          "pending": 2
+        }
+      },
+      "boost_action_counts": {
+        "safety": 0,
+        "perception": 400,
+        "cooperative": 0,
+        "mapping": 0
+      }
+    },
+    "improved_ppo": {
+      "generated": 14977,
+      "delivered_on_time": 13805,
+      "deadline_misses": 1130,
+      "pending_at_end": 42,
+      "miss_percent_resolved": 7.566119852695012,
+      "mean_on_time_radio_latency_ms": 17.509021544675296,
+      "by_class": {
+        "EBA": {
+          "generated": 100,
+          "delivered": 82,
+          "missed": 18,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 5334,
+          "delivered": 5175,
+          "missed": 159,
+          "pending": 0
+        },
+        "LiDAR": {
+          "generated": 864,
+          "delivered": 323,
+          "missed": 503,
+          "pending": 38
+        },
+        "CPM": {
+          "generated": 7910,
+          "delivered": 7684,
+          "missed": 224,
+          "pending": 2
+        },
+        "HD Map": {
+          "generated": 769,
+          "delivered": 541,
+          "missed": 226,
+          "pending": 2
+        }
+      },
+      "boost_action_counts": {
+        "safety": 231,
+        "perception": 0,
+        "cooperative": 161,
+        "mapping": 8
+      }
+    },
+    "equal_allocation": {
+      "generated": 14977,
+      "delivered_on_time": 8786,
+      "deadline_misses": 6150,
+      "pending_at_end": 41,
+      "miss_percent_resolved": 41.1756829137654,
+      "mean_on_time_radio_latency_ms": 22.4832187571136,
+      "by_class": {
+        "EBA": {
+          "generated": 100,
+          "delivered": 15,
+          "missed": 85,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 5334,
+          "delivered": 2905,
+          "missed": 2429,
+          "pending": 0
+        },
+        "LiDAR": {
+          "generated": 864,
+          "delivered": 444,
+          "missed": 382,
+          "pending": 38
+        },
+        "CPM": {
+          "generated": 7910,
+          "delivered": 4664,
+          "missed": 3245,
+          "pending": 1
+        },
+        "HD Map": {
+          "generated": 769,
+          "delivered": 758,
+          "missed": 9,
+          "pending": 2
+        }
+      }
+    }
+  },
+  "2029": {
+    "original_ppo": {
+      "generated": 13500,
+      "delivered_on_time": 6712,
+      "deadline_misses": 6610,
+      "pending_at_end": 178,
+      "miss_percent_resolved": 49.617174598408646,
+      "mean_on_time_radio_latency_ms": 19.902908404666466,
+      "by_class": {
+        "EBA": {
+          "generated": 50,
+          "delivered": 15,
+          "missed": 35,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 3808,
+          "delivered": 2092,
+          "missed": 1715,
+          "pending": 1
+        },
+        "LiDAR": {
+          "generated": 839,
+          "delivered": 839,
+          "missed": 0,
+          "pending": 0
+        },
+        "CPM": {
+          "generated": 7792,
+          "delivered": 3307,
+          "missed": 4485,
+          "pending": 0
+        },
+        "HD Map": {
+          "generated": 1011,
+          "delivered": 459,
+          "missed": 375,
+          "pending": 177
+        }
+      },
+      "boost_action_counts": {
+        "safety": 0,
+        "perception": 400,
+        "cooperative": 0,
+        "mapping": 0
+      }
+    },
+    "improved_ppo": {
+      "generated": 13500,
+      "delivered_on_time": 12260,
+      "deadline_misses": 1042,
+      "pending_at_end": 198,
+      "miss_percent_resolved": 7.833408509998496,
+      "mean_on_time_radio_latency_ms": 15.30268129912502,
+      "by_class": {
+        "EBA": {
+          "generated": 50,
+          "delivered": 50,
+          "missed": 0,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 3808,
+          "delivered": 3750,
+          "missed": 57,
+          "pending": 1
+        },
+        "LiDAR": {
+          "generated": 839,
+          "delivered": 337,
+          "missed": 482,
+          "pending": 20
+        },
+        "CPM": {
+          "generated": 7792,
+          "delivered": 7618,
+          "missed": 174,
+          "pending": 0
+        },
+        "HD Map": {
+          "generated": 1011,
+          "delivered": 505,
+          "missed": 329,
+          "pending": 177
+        }
+      },
+      "boost_action_counts": {
+        "safety": 212,
+        "perception": 0,
+        "cooperative": 180,
+        "mapping": 8
+      }
+    },
+    "equal_allocation": {
+      "generated": 13500,
+      "delivered_on_time": 8363,
+      "deadline_misses": 4942,
+      "pending_at_end": 195,
+      "miss_percent_resolved": 37.143930853062756,
+      "mean_on_time_radio_latency_ms": 21.732182231256743,
+      "by_class": {
+        "EBA": {
+          "generated": 50,
+          "delivered": 21,
+          "missed": 29,
+          "pending": 0
+        },
+        "CAM": {
+          "generated": 3808,
+          "delivered": 2644,
+          "missed": 1164,
+          "pending": 0
+        },
+        "LiDAR": {
+          "generated": 839,
+          "delivered": 450,
+          "missed": 369,
+          "pending": 20
+        },
+        "CPM": {
+          "generated": 7792,
+          "delivered": 4579,
+          "missed": 3213,
+          "pending": 0
+        },
+        "HD Map": {
+          "generated": 1011,
+          "delivered": 669,
+          "missed": 167,
+          "pending": 175
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+MsgNak received - resending
+Remote target is little-endian
+Remote: /tmp/neuro_aux_0902a1a069_native
+[New pid 794626 tid 1]
+Target: QNX vm3 8.0.0 2026/10/30-09:10:05EDT x86pc
+
+[New pid 794626 tid 2]
+[New pid 794626 tid 3]
+equal_priority: SCHED_FIFO CPU 0 priorities 10/10; emergency response 6344.5 us; expected ordering verified
+
+warning: Thread pid 794626 tid 2 already exists!
+warning: Thread pid 794626 tid 3 already exists!
+emergency_priority: SCHED_FIFO CPU 0 priorities 10/20; emergency response 6.8 us; expected ordering verified
+
+[Inferior 1 (pid 794626) exited normally]
+No inferior.
